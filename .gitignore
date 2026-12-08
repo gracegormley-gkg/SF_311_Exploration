@@ -1,0 +1,26 @@
+# --- Photo data (privacy) ---
+photos/
+photo_download_log.csv
+
+# --- Large files (GitHub rejects files over 100 MB) ---
+clip_out/embeddings*.npy
+
+# --- Data files: link to DataSF in the README instead ---
+# (they contain media_url links to every photo)
+*.csv
+
+# keep the small hand-label files (IDs, labels, notes only)
+!clip_out/hand_label_sample.csv
+!clip_out/hand_label_v2.csv
+
+# --- Course handout (not my work) ---
+STAT362_Final_Project_Description*.pdf
+
+# --- Python / Jupyter / Quarto clutter ---
+__pycache__/
+.ipynb_checkpoints/
+*_files/
+.quarto/
+
+# --- macOS ---
+.DS_Store
