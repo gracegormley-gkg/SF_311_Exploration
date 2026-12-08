@@ -13,6 +13,9 @@ clip_out/embeddings*.npy
 !clip_out/hand_label_sample.csv
 !clip_out/hand_label_v2.csv
 
+# --- Canvas dataset zip (221 MB, over GitHub's 100 MB limit) ---
+*.zip
+
 # --- Course handout (not my work) ---
 STAT362_Final_Project_Description*.pdf
 
