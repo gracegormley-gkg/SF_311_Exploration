@@ -16,6 +16,10 @@ clip_out/embeddings*.npy
 # --- Canvas dataset zip (221 MB, over GitHub's 100 MB limit) ---
 *.zip
 
+# --- Slides and screenshots ---
+ML Final - Gormley.pdf
+Screenshot*.png
+
 # --- Course handout (not my work) ---
 STAT362_Final_Project_Description*.pdf
 
